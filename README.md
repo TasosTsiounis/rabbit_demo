@@ -17,5 +17,14 @@ RabbitMQ basics:
 In this project : direct exchange
 
 
+![here should be a diagram screenshot](image.png)
 
+
+
+specifics:
+
+- as package manager uv is used for much faster installation
+create pyproject.toml -> uv.lock -> uv sync 
+
+- pika is the python cliend for RabbitMQ which manages the connection via the AMQP protocol
 
